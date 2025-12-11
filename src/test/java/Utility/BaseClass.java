@@ -16,7 +16,7 @@ import org.openqa.selenium.interactions.Actions;
 
 public class BaseClass 
 {
-	public static String url = "http://10.106.100.239:9091/MES/PM_Elog/";
+	public static String url = "http://10.1/MES/PM_Elog/";
 	public static WebDriver driver;
 	
 	public static void startdriver() 
